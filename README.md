@@ -48,7 +48,7 @@ You only need Go **1.22+** to build. The resulting binary is standalone.
 
 ### Linux
 ```bash
-git clone <repository-url> sentrix && cd sentrix
+git clone https://github.com/monsifhmouri/sentrix && cd sentrix
 make build
 sudo install bin/sentrix /usr/local/bin/sentrix
 sentrix version
@@ -56,7 +56,7 @@ sentrix version
 
 ### Windows (PowerShell)
 ```powershell
-git clone <repository-url> sentrix; cd sentrix
+git clone https://github.com/monsifhmouri/sentrix  ; cd sentrix
 go build -trimpath -o sentrix.exe ./cmd/sentrix
 .\sentrix.exe version
 ```
